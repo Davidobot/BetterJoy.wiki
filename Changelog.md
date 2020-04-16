@@ -1,4 +1,3 @@
-# Changelog
 ### v6
 * Added option from starting the application minimized to tray
    * thanks [marco-calautti](https://github.com/marco-calautti)
