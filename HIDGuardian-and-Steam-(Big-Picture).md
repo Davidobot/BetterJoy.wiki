@@ -6,6 +6,9 @@ Here's how to make everything play nicely:
 1. Navigate to the `Drivers/HIDGuardian` folder, after reading the README.txt in `Drivers`
 2. Run `HIDGuardian Install (Run as Admin).bat` as admin
 3. Open `BetterJoyForCemu.exe.Config` and change the line `<add key="UseHIDG" value="false" />` to `<add key="UseHIDG" value="true" />`
+4. Set `PurgeWhitelist` and `PurgeAffectedDevices` to `false`
 4. Run **BetterJoy**
+5. Restart your computer
+4. Use Steam/BetterJoy as you like
 
 HIDGuardian will hide the DirectInput device from everything other than BetterJoy. It will unhide it after BetterJoy is exited. If something goes wrong and your PC stops picking up your controllers, look into the *FAQ and Problems* section.
