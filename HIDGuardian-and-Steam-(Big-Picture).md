@@ -12,3 +12,7 @@ Here's how to make everything play nicely:
 4. Use Steam/BetterJoy as you like
 
 HIDGuardian will hide the DirectInput device from everything other than BetterJoy. It will unhide it after BetterJoy is exited. If something goes wrong and your PC stops picking up your controllers, look into the *FAQ and Problems* section.
+
+Please note, you **must not** remove the HG drivers and virtual device if the class filter is still in the registry.
+
+For issues with your system not recognising controllers after uninstallation, see [here](https://forums.vigem.org/topic/451/taming-hidguardian-gen1).
