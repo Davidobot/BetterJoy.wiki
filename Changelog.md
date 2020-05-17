@@ -1,3 +1,23 @@
+## v6.2
+* Rumble motor fix
+* Added power off options
+  * thanks [andreabak](https://github.com/andreabak)
+  * default: hold home button for 2 seconds
+  * option to turn off automatically after program close
+* Fixed input lag for USB and BT
+  * thanks [RobertBorg](https://github.com/RobertBorg)
+
+## v6.1
+Mostly bug-fixes and QoL
+
+* Fixed rumble lag introduced in v6 but not present in v5
+* Added DS4 emulation 
+* Changed driver installation process to be a lot more pain-free
+* Fixed joycon-to-joycon mapping
+* Name change to BetterJoy
+* Implemented activate-gyro button
+* Bugfixes
+
 ### v6
 * Added option from starting the application minimized to tray
    * thanks [marco-calautti](https://github.com/marco-calautti)
