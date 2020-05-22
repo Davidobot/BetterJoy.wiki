@@ -1,3 +1,10 @@
+## v6.3
+ * Added ability to map gyro to analogue trigger inputs
+ * Added checks to forbid running multiple instances of the program
+ * Fixed input lag
+   * thanks [RobertBorg](https://github.com/RobertBorg)
+ * Added ability to specify inactivity timeout period (default: 30 mins)
+
 ## v6.2
 * Rumble motor fix
 * Added power off options
