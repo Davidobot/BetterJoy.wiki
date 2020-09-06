@@ -1,3 +1,8 @@
+## v6.4α
+ * Fixed rumble making weird noises
+ * Bug fixes (check the commits for more info)
+ * Started implementing 3rd-party controller support
+
 ## v6.3
  * Added ability to map gyro to analogue trigger inputs
  * Added checks to forbid running multiple instances of the program
